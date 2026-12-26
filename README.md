@@ -16,5 +16,5 @@ I am a final-year **Applied Mathematics and Computation** student at **Instituto
 
 ## 📫 Let's Connect
 
-- **LinkedIn:** [Mariana Barbosa](www.linkedin.com/in/mariana-barbosa-1321b92bb)
+- **LinkedIn:** [Mariana Barbosa](https://www.linkedin.com/in/mariana-barbosa-1321b92bb)
 - **Email:** sbmary527@gmail.com
